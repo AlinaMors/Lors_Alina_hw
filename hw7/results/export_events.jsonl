@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-14T05:12:59.245Z", "event": "export_complete", "csv_path": "results/answers.csv", "iceberg_rows": 150, "integrity_passed": true}

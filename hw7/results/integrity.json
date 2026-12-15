@@ -1,0 +1,23 @@
+{
+  "source_count": 150,
+  "iceberg_row_count": 150,
+  "unique_vacancy_id_count": 150,
+  "duplicate_vacancy_ids": [],
+  "missing_source_ids": [],
+  "unexpected_ids": [],
+  "all_source_vacancies_present": true,
+  "no_duplicate_vacancies": true,
+  "answers_columns_match_message_schema": true,
+  "actual_iceberg_columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "invalid_answers": [],
+  "iceberg_table": "hw7.answers",
+  "iceberg_lake": "runs/20261208-015827-412790/lake",
+  "snapshot_id": 5418085083921457711,
+  "passed": true
+}
