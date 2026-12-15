@@ -1,0 +1,25 @@
+{
+  "source_table": "silver.vacancies",
+  "variant": "9 - мобильные разработчики (ДЗ №6)",
+  "source_rows_scanned": 3713,
+  "variant_rows_before_description_deduplication": 3713,
+  "duplicate_descriptions_removed": 891,
+  "unique_variant_rows": 2822,
+  "selected_rows": 150,
+  "selection_order": [
+    "published_at DESC",
+    "numeric vacancy_id DESC for equal publication dates",
+    "keep the first exact description occurrence",
+    "take the first 150 rows"
+  ],
+  "selected_date_range": {
+    "newest": "2024-09-14",
+    "oldest": "2024-09-11"
+  },
+  "selected_ids_unique": true,
+  "selected_descriptions_unique": true,
+  "silver_snapshot_id": 5335702341502257524,
+  "source_archive": "iceberg_tables.zip",
+  "source_archive_sha256": "998bf64c4932e9ae6305ed00dffeda485b9db163e02af8d64911b1c9958dd6ab",
+  "decision_backend": "regex fallback; long-description comparison is waived by assignment"
+}
